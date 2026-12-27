@@ -1,0 +1,4 @@
+# Business Central generated files
+.alpackages/
+.snapshots/
+*.app
